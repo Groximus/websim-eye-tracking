@@ -71,6 +71,52 @@ body {
     animation: fadeOut 0.5s forwards;
 }
 
+.moving-calibration-dot {
+    position: fixed;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: rgba(255, 140, 0, 0.8);
+    border: 3px solid rgba(200, 100, 0, 0.9);
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    z-index: 1000;
+    box-shadow: 0 0 20px rgba(255, 140, 0, 0.5);
+}
+
+.calibration-text {
+    position: fixed;
+    background: rgba(0, 120, 255, 0.7);
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    transform: translate(-50%, -50%);
+    cursor: pointer;
+    z-index: 1000;
+    transition: all 0.3s;
+    border: 2px solid rgba(0, 80, 200, 0.9);
+}
+
+.calibration-text:hover {
+    transform: translate(-50%, -50%) scale(1.1);
+    background: rgba(0, 150, 255, 0.9);
+}
+
+.calibration-text.clicked {
+    animation: fadeOut 0.5s forwards;
+}
+
+.saccade-point {
+    background: rgba(150, 0, 255, 0.7);
+    border-color: rgba(100, 0, 200, 0.9);
+}
+
+.saccade-point:hover {
+    background: rgba(180, 0, 255, 0.9);
+}
+
 @keyframes fadeOut {
     to {
         transform: translate(-50%, -50%) scale(0);
