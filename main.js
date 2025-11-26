@@ -41,7 +41,7 @@ const staticPositions = [
 ];
 
 function startPhase1() {
-    status.textContent = 'Phase 1/4: Click each circle';
+    status.textContent = 'Phase 1/4: Look at and click each circle';
     status.classList.add('ready');
     
     staticPositions.forEach((pos, index) => {
