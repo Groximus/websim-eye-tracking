@@ -49,3 +49,32 @@ body {
     pointer-events: none;
 }
 
+.calibration-point {
+    position: fixed;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: rgba(0, 120, 255, 0.7);
+    border: 3px solid rgba(0, 80, 200, 0.9);
+    transform: translate(-50%, -50%);
+    cursor: pointer;
+    z-index: 1000;
+    transition: all 0.3s;
+}
+
+.calibration-point:hover {
+    transform: translate(-50%, -50%) scale(1.2);
+    background: rgba(0, 150, 255, 0.9);
+}
+
+.calibration-point.clicked {
+    animation: fadeOut 0.5s forwards;
+}
+
+@keyframes fadeOut {
+    to {
+        transform: translate(-50%, -50%) scale(0);
+        opacity: 0;
+    }
+}
+
